@@ -1,0 +1,8 @@
+{
+  "name": "dekho",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --no-warnings test/api.test.js"
+  }
+}
